@@ -1,0 +1,1 @@
+![](https://github.com/PROTECO/web_junio2018/blob/master/Intermedio/lorem/lol.jpg)
