@@ -11,4 +11,4 @@
 ### barcenitas.proteco@gmail.com     (Auxiliar)
 ***
 
-__Sitio oficial: [proteco.mx](https://proteco.mx)__
+__Sitio oficial: [proteco.mx](http://proteco.mx)__
