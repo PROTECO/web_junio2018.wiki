@@ -1,4 +1,4 @@
-# CSS gráfico
-# Bootstrap 4
-# Posicionamiento en motores de búsqueda
-# Materialize
+* # CSS gráfico
+* # Bootstrap 4
+* # Posicionamiento en motores de búsqueda
+* # Materialize
