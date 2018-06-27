@@ -1,1 +1,1 @@
-**Si tienes alguna duda [[ contacta a alguno de los instructores|Contacto]].**
+**Si tienes alguna duda [[ contacta a alguno de los instructores|3 Contacto]].**
