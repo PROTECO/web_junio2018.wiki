@@ -22,4 +22,6 @@ https://youtu.be/e_j_uEKRVrw
 [https://youtu.be/Bh0iob2CXCY](https://youtu.be/Bh0iob2CXCY)
 ***
 ## Montando nuestra página web usando FileZilla
+![fileZilla](https://img.utdstc.com/icons/filezilla-3-3-0.png:s)
+
 [https://youtu.be/tKxHmV1GnF4](https://youtu.be/tKxHmV1GnF4)
