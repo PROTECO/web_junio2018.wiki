@@ -7,6 +7,8 @@
 [https://youtu.be/z5618l5zLDs](https://youtu.be/z5618l5zLDs)
 ***
 ## Instalación de git en Mac
+[http://www.s4g.com/assets/images/patches/misc_apple.jpg](mac)
+
 https://youtu.be/e_j_uEKRVrw
 ***
 ## ¿Cómo subir un proyecto a GitHub desde línea de comandos?
