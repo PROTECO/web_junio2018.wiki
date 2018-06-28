@@ -7,7 +7,7 @@
 [https://youtu.be/z5618l5zLDs](https://youtu.be/z5618l5zLDs)
 ***
 ## Instalación de git en Mac
-[http://www.s4g.com/assets/images/patches/misc_apple.jpg](mac)
+![mac](http://www.s4g.com/assets/images/patches/misc_apple.jpg)
 
 https://youtu.be/e_j_uEKRVrw
 ***
