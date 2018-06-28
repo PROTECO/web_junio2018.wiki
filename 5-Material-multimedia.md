@@ -2,6 +2,8 @@
 ***
 ***
 ## Instalación de git en Windows
+![windows](https://img.utdstc.com/icons/windows-8-1-preview.png:s)
+
 [https://youtu.be/z5618l5zLDs](https://youtu.be/z5618l5zLDs)
 ***
 ## Instalación de git en Mac
