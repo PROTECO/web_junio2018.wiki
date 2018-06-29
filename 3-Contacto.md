@@ -4,9 +4,9 @@
 ***
 ### &nbsp;&nbsp; 🎓 &nbsp;&nbsp; juliocesar.proteco@gmail.com &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (Adjunto)
 ***
-### &nbsp;&nbsp; 🎓 &nbsp;&nbsp; cecilia***********@gmail.com &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (Adjunto)
+### &nbsp;&nbsp; 🎓 &nbsp;&nbsp; cesos1104@gmail.com &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (Adjunto)
 ***
-### &nbsp;&nbsp; 🎓 &nbsp;&nbsp; diego.proteco@gmail.com &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (Auxiliar)
+### &nbsp;&nbsp; 🎓 &nbsp;&nbsp; diego.proteco@gmail.com &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (Auxiliar)
 ***
 ### &nbsp;&nbsp; 🎓 &nbsp;&nbsp; barcenitas.proteco@gmail.com &nbsp;&nbsp;&nbsp;&nbsp; (Auxiliar)
 ***
