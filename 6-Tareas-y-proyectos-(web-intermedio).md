@@ -3,7 +3,7 @@ Realizar tu nombre con transformaciones [ejemplo](http://m.gifmania.com/Gif-Anim
 ## Tarea 2
 Rellenar con información real (no lorems) una plantilla de HTML5 UP.
 ## Tarea 3
-[contestar la encuesta para obtener la constancia](goo.gl/ofB1rZ).
+[contestar la encuesta para obtener la constancia - Requisito 1](goo.gl/ofB1rZ).
 
 ## Proyecto
 [Clic para ver el Proyecto de Web Intermedio](https://webintermedio.000webhostapp.com/)
