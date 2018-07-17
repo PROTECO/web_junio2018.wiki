@@ -5,5 +5,5 @@ Rellenar con información real (no lorems) una plantilla de HTML5 UP.
 ## Tarea 3
 [contestar la encuesta para obtener la constancia](goo.gl/ofB1rZ).
 
-##Proyecto
-[Proyecto Web Intermedio](https://webintermedio.000webhostapp.com/)
+## Proyecto
+[Click para ver el Proyecto de Web Intermedio](https://webintermedio.000webhostapp.com/)
