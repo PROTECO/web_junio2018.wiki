@@ -1,3 +1,0 @@
-* # [[ Avanzado]]()
-* # [[ Intermedio]]()
-* # [[ Avanzado]]()
