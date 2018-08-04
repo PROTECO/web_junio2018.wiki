@@ -1,4 +1,4 @@
-## Visualiza tus logros
+# **Visualiza tus logros**
 
 ***
 
@@ -7,7 +7,7 @@
 
 ***
 
-### ¿Calificaciones? ¿Entregaste tus tareas y el proyecto?
+### ¿Calificaciones? ¿Entregaste tus tareas y proyectos?
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Checa tus calificaciones actualizadas aquí...&nbsp;&nbsp; 📝](https://docs.google.com/spreadsheets/d/1vRN29fT2-rHiC-1sjP-2gHJJAFOXgAC4_iaor2CV9sI/edit?usp=sharing)
 
 ***
