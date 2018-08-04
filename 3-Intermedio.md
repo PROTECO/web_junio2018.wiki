@@ -1,1 +1,1 @@
-[☝ Da clic para ir al link del repositorio ](https://github.com/PROTECO/web_junio2018/tree/master/Avanzado)
+[☝ Da clic para ir al link del repositorio ](https://github.com/PROTECO/web_junio2018/tree/master/Intermedio)
