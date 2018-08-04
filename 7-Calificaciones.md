@@ -2,7 +2,7 @@
 
 ***
 
-## Registra tu correo y usuario de GitHub:
+### Registra tu correo electrónico y tu nombre de usuario de GitHub:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Registro...&nbsp;&nbsp; ✏](https://docs.google.com/spreadsheets/d/18kpo2qoPAnAdXT19bnbjlRjqtIJNTqMnTD94Ti94Ipk/edit?ts=5b34de7b#gid=0)
 
 ***
